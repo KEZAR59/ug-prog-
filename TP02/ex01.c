@@ -2,12 +2,10 @@ void ft_print(void);
 
 void ft_print_more(int number)
 {
-    int i;
-
-    i = 0;
-    while (i < number)
+    while (number > 0)
     {
         ft_print();
-        i = i + 1;
+        number--;
     }
 }
+
